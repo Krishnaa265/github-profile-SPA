@@ -14,7 +14,7 @@ A React Single Page Application built to demonstrate:
 - GitHub REST API
 
 ## Features
-- SPA navigation without page reload
+- SPA navigation without page reload 
 - Dynamic user routes
 - Preloaded data using route loaders
 - Responsive layout
